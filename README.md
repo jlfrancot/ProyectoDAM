@@ -20,9 +20,13 @@ TEMA 1 - IDENTIFICACION DEL PRODUCTO
 ## Trabajos pendientes
 
 TEMA 2 - Diseño
+
 TEMA 3 - Planificación
+
 TEMA 4 - Seguimiento
+
 TEMA 5 - Producto
+
 TEMA 6 - Manuales y defensa
 
 **Estado del proyecto:** En desarrollo. Pendiente de finalizar.
