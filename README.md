@@ -12,9 +12,6 @@ Aplicación Java para transformar archivos contables de diferentes ERP y prepara
 - 1.2 - Estudio de mercado (DAFO)
 - 1.3 - Innovación, dificultad e investigación
 - 1.4 - Ayudas y subvenciones
-
-## Pendiente de realizar
-
 - 1.5 Casos de Uso
 - 1.6 Requerimientos
 - 1.7 Bocetos de interfaz
