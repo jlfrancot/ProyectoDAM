@@ -8,6 +8,7 @@ Aplicación Java para transformar archivos contables de diferentes ERP y prepara
 
 ## Trabajos realizados
 
+TEMA 1 - IDENTIFICACION DEL PRODUCTO
 - 1.1 - Análisis del sector
 - 1.2 - Estudio de mercado (DAFO)
 - 1.3 - Innovación, dificultad e investigación
@@ -16,6 +17,12 @@ Aplicación Java para transformar archivos contables de diferentes ERP y prepara
 - 1.6 Requerimientos
 - 1.7 Bocetos de interfaz
 
----
+## Trabajos pendintes
+
+TEMA 2 - Diseño
+TEMA 3 - Planificación
+TEMA 4 - Seguimiento
+TEMA 5 - Producto
+TEMA 6 - Manuales y defensa
 
 **Estado del proyecto:** En desarrollo. Pendiente de finalizar.
