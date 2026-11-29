@@ -17,7 +17,7 @@ TEMA 1 - IDENTIFICACION DEL PRODUCTO
 - 1.6 Requerimientos
 - 1.7 Bocetos de interfaz
 
-## Trabajos pendintes
+## Trabajos pendientes
 
 TEMA 2 - Diseño
 TEMA 3 - Planificación
