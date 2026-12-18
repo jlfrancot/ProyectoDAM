@@ -13,14 +13,22 @@ TEMA 1 - IDENTIFICACION DEL PRODUCTO
 - 1.2 - Estudio de mercado (DAFO)
 - 1.3 - Innovación, dificultad e investigación
 - 1.4 - Ayudas y subvenciones
-- 1.5 Casos de Uso
-- 1.6 Requerimientos
-- 1.7 Bocetos de interfaz
+- 1.5 - Casos de Uso
+- 1.6 - Requerimientos
+- 1.7 - Bocetos de interfaz
 
-## Trabajos pendientes
+## Trabajos en desarrollo
 
 TEMA 2 - Diseño
+- 2.8 - Estudio Viabilidad
+- 2.9 - Planificación, ciclo vida, Gantt 
+- 2.10 - Entidad Relación
+- 2.11 - Esquema Relacional
+- 2.12 - Diagrama de clases
+- 2.13 - Diseño de Interfaces
+- 2.14 - Plan de pruebas
 
+## Trabajos pendientes
 TEMA 3 - Planificación
 
 TEMA 4 - Seguimiento
